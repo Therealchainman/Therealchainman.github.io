@@ -1,0 +1,152 @@
+.intro {
+  padding: 48px 0 32px;
+}
+
+.command {
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: var(--accent);
+}
+
+.title {
+  margin: 0 0 16px;
+  font-size: clamp(40px, 6vw, 56px);
+  letter-spacing: -1.5px;
+}
+
+.lead {
+  margin: 0;
+  max-width: 640px;
+  font-size: 19px;
+  color: var(--muted);
+}
+
+.star {
+  color: var(--highlight);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-soft);
+  font-family: var(--font-mono);
+  font-size: 14px;
+}
+
+.flag {
+  margin-right: 6px;
+  color: var(--faint);
+}
+
+.chip {
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.chip:hover {
+  border-color: var(--accent);
+}
+
+.chipActive {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.count {
+  opacity: 0.75;
+}
+
+.list {
+  padding: 8px 0 72px;
+  font-size: 16px;
+}
+
+.year {
+  padding-top: 28px;
+}
+
+.yearLabel {
+  margin: 0 0 8px;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 24px;
+  margin: 0 -12px;
+  padding: 18px 12px;
+  border-bottom: 1px solid #1a1d24;
+  border-radius: var(--radius-sm);
+}
+
+.row:hover {
+  background: var(--surface);
+}
+
+.period {
+  flex: 0 0 96px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--faint);
+}
+
+.nameCol {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+.name {
+  margin: 0;
+  font-size: 19px;
+}
+
+.kind {
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--faint);
+}
+
+.summary {
+  flex: 3 1 380px;
+  min-width: 0;
+  margin: 0;
+  color: var(--muted);
+}
+
+.tags {
+  flex: 1 1 200px;
+  gap: 6px;
+}
+
+.link {
+  flex: 0 0 64px;
+  text-align: right;
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+.private {
+  color: var(--faint);
+}
+
+@media (max-width: 720px) {
+  .link {
+    text-align: left;
+  }
+}

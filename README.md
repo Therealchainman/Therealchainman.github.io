@@ -1,32 +1,36 @@
-# React + TypeScript + Vite
+# therealchainman.github.io
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal portfolio: https://therealchainman.github.io
 
-Currently, two official plugins are available:
+React + TypeScript + Vite, deployed to GitHub Pages by GitHub Actions on every push to `main`.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Develop
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev       # http://localhost:5173
+npm run build     # type-check + production build into dist/
+npm run lint
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Editing content
+
+All text lives in `src/content/`, so updating the site rarely means touching components.
+
+| File | What it holds |
+|---|---|
+| `profile.ts` | Name, headline, bio, links, photo path |
+| `experience.ts` | Roles, bullets, stats, education |
+| `projects.ts` | Every project. `featured: true` shows it on the home page; all of them appear on `/projects`. An optional `diagram` gives the first featured project the wide spotlight card. |
+| `competitive.ts` | Current contest ratings and the solved-problems summary |
+| `about.ts` | About text and the bookshelf |
+
+**Images:** the avatar is `public/images/avatar.webp` (384×384). The link-preview image is
+`public/og-image.jpg`; the favicons are `public/favicon-16.png` / `favicon-32.png`, plus
+`apple-touch-icon.png`. Replace them with files of the same size to change them.
+
+## Routing on GitHub Pages
+
+Pages are `/` and `/projects` (React Router). GitHub Pages has no server-side routing, so
+`npm run build` copies `index.html` to `404.html`; a refresh on `/projects` loads the app,
+which then renders the right page.

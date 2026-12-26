@@ -1,0 +1,98 @@
+.panel {
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+.file {
+  color: var(--text-strong);
+}
+
+.caption {
+  color: var(--faint);
+}
+
+.spacer {
+  flex: 1;
+}
+
+.button {
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text-strong);
+  font: inherit;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #1f232b;
+}
+
+.grid {
+  display: grid;
+  gap: 2px;
+  padding: 16px;
+}
+
+.cell {
+  aspect-ratio: 1 / 1;
+  border-radius: 2px;
+}
+
+.empty {
+  background: #15181e;
+}
+
+.wall {
+  background: #343944;
+}
+
+.endpoint {
+  background: var(--text-strong);
+}
+
+.visited {
+  background: var(--accent-dim);
+}
+
+.frontier {
+  background: var(--accent);
+}
+
+.path {
+  background: var(--highlight);
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0 16px 14px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--faint);
+}
+
+.visitedCount {
+  color: var(--accent);
+}
+
+.pathCount {
+  color: var(--highlight);
+}
